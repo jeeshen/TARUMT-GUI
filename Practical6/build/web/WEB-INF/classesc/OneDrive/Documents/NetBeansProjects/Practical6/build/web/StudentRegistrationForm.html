@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .form-container {
+            width: 400px;
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+        }
+        input[type="text"], select {
+            width: 200px;
+            padding: 3px;
+        }
+        .radio-group {
+            display: inline-block;
+        }
+        .button-group {
+            margin-top: 15px;
+        }
+        button {
+            padding: 3px 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h3>New Student Details</h3>
+        <form action="StudentServlet" method="GET">
+            <div class="form-group">
+                <label>Student ID:</label>
+                <input type="text" name="studentId" id="studentId">
+            </div>
+            <div class="form-group">
+                <label>IC Number:</label>
+                <input type="text" name="icNumber" id="icNumber">
+            </div>
+            <div class="form-group">
+                <label>Name:</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="form-group">
+                <label>Level:</label>
+                <span class="radio-group">
+                    <input type="radio" name="level" id="foundation" value="F">
+                    <label for="foundation">Foundation</label>
+                </span>
+                <span class="radio-group">
+                    <input type="radio" name="level" id="diploma" value="D">
+                    <label for="diploma">Diploma</label>
+                </span>
+                <span class="radio-group">
+                    <input type="radio" name="level" id="bachelor" value="B">
+                    <label for="bachelor">Bachelor</label>
+                </span>
+            </div>
+            <div class="form-group">
+                <label>Programme:</label>
+                <select name="programme" id="programme">
+                    <option value="IA">Information Systems Engineering</option>
+                    <option value="IB">Business Information Systems</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Year of Study:</label>
+                <select name="yearOfStudy" id="yearOfStudy">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                </select>
+            </div>
+            <div class="button-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
